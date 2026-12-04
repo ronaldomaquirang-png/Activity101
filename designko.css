@@ -37,6 +37,10 @@ body {
     overflow: hidden;
 }
 
+.card {
+    margin-bottom: 24px;
+}
+
 .first {
     float: left;
     width: 24%;
@@ -149,6 +153,84 @@ body {
 }
 
 .third p {
+    margin: 0;
+    color: dimgray;
+    font-size: 17px;
+    line-height: 1.95;
+}
+
+.fourth {
+    float: left;
+    width: 24%;
+    margin-right: 0;
+    height: 514px;
+    overflow: hidden;
+    background: white;
+    border: 3px solid;
+    border-color: darkorange;
+    border-radius: 18px;
+}
+
+.fourth img {
+    display: block;
+    width: 100%;
+    height: 200px;
+    object-fit: fill;
+    border-bottom: 1px solid lightgray;
+}
+
+.fourth div {
+    height: 310px;
+    padding: 18px 22px 24px;
+}
+
+.fourth h2 {
+    margin: 0 0 13px;
+    color: black;
+    font-size: 31px;
+    line-height: 1.1;
+}
+
+.fourth p {
+    margin: 0;
+    color: dimgray;
+    font-size: 17px;
+    line-height: 1.95;
+}
+
+.fourth {
+    float: left;
+    width: 24%;
+    margin-right: 0;
+    height: 514px;
+    overflow: hidden;
+    background: white;
+    border: 3px solid;
+    border-color: darkorange;
+    border-radius: 18px;
+}
+
+.fourth img {
+    display: block;
+    width: 100%;
+    height: 200px;
+    object-fit: fill;
+    border-bottom: 1px solid lightgray;
+}
+
+.fourth div {
+    height: 310px;
+    padding: 18px 22px 24px;
+}
+
+.fourth h2 {
+    margin: 0 0 13px;
+    color: black;
+    font-size: 31px;
+    line-height: 1.1;
+}
+
+.fourth p {
     margin: 0;
     color: dimgray;
     font-size: 17px;
